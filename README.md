@@ -1,8 +1,7 @@
 <div align="center">
 
-  <img
-    src="[https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=220§ion=header&text=PHT%20Security%20System&fontSize=70&fontColor=FFFF00&animation=fadeIn&fontAlignY=35&stroke=FFFF00&strokeWidth=2](https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=220§ion=header&text=PHT%20Security%20System&fontSize=70&fontColor=FFFF00&animation=fadeIn&fontAlignY=35&stroke=FFFF00&strokeWidth=2)"
-    width="100%"
+ 
+<img src="./banner.svg" width="100%" alt="PHT Security System Banner" />    width="100%"
     alt="PHT Security System Banner"
   />
 
