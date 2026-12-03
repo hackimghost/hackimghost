@@ -60,11 +60,10 @@ Minha trajetória na cibersegurança nasceu da engenharia prática em baixo nív
 
 ---
 
-### 📊 Sovereign Framework Activity
+
+
+### 📊 Sovereign Framework Architecture
 
 <div align="center">
-
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=hackimghost&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=00e5ff&text_color=cbd5e1" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hackimghost&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=cbd5e1" />
-
+  <img src="./architecture.svg" width="100%" alt="Sovereign Framework Telemetry" />
 </div>
