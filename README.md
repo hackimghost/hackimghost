@@ -1,9 +1,8 @@
 <div align="center">
 
  
-<img src="./banner.svg" width="100%" alt="PHT Security System Banner" />    width="100%"
-    alt="PHT Security System Banner"
-  />
+<img src="./banner.svg" width="100%" alt="PHT Security System Banner" />    
+    
 
   ### 🛡️ Active Kernel Defense, Adversary Emulation & Sovereign Threat Intelligence
 
