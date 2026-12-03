@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="100%">
+  <defs>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090e17" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="glowBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="220" rx="10" fill="url(#panelBg)" stroke="#1e293b" stroke-width="1.5" />
+
+  
+  <text x="24" y="30" fill="#38bdf8" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    SOVEREIGN FRAMEWORK TELEMETRY // RING-0 &amp; GRAPHRAG
+  </text>
+  <circle cx="868" cy="25" r="5" fill="#00e5ff" />
+
+  
+  <line x1="95" y1="115" x2="215" y2="75" stroke="#00e5ff" stroke-width="1.5" stroke-opacity="0.7" />
+  <line x1="95" y1="115" x2="215" y2="155" stroke="#00e5ff" stroke-width="1.5" stroke-opacity="0.7" />
+  <line x1="215" y1="75" x2="355" y2="115" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.8" />
+  <line x1="215" y1="155" x2="355" y2="115" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.8" />
+  <line x1="355" y1="115" x2="470" y2="115" stroke="#00e5ff" stroke-width="2" />
+
+  <rect x="35" y="95" width="90" height="40" rx="6" fill="#0b1320" stroke="#00e5ff" stroke-width="1.4" />
+  <text x="80" y="119" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="11" font-weight="700">EDGE / TUNNEL</text>
+
+  <rect x="170" y="55" width="95" height="38" rx="6" fill="#0b1320" stroke="#38bdf8" stroke-width="1.4" />
+  <text x="217" y="78" text-anchor="middle" fill="#38bdf8" font-family="monospace" font-size="11" font-weight="700">eBPF RING-0</text>
+
+  <rect x="170" y="136" width="95" height="38" rx="6" fill="#0b1320" stroke="#a855f7" stroke-width="1.4" />
+  <text x="217" y="159" text-anchor="middle" fill="#c084fc" font-family="monospace" font-size="11" font-weight="700">AMTD + TPM2</text>
+
+  <rect x="315" y="95" width="95" height="40" rx="6" fill="#0b1320" stroke="#00e5ff" stroke-width="1.4" />
+  <text x="362" y="119" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="11" font-weight="700">SWARM Ed25519</text>
+
+  <rect x="445" y="95" width="95" height="40" rx="6" fill="#082f49" stroke="#00e5ff" stroke-width="1.6" />
+  <text x="492" y="119" text-anchor="middle" fill="#00e5ff" font-family="monospace" font-size="11" font-weight="700">GRAPHRAG AI</text>
+
+  
+  <line x1="565" y1="45" x2="565" y2="195" stroke="#1e293b" stroke-width="1.5" />
+
+  
+  <text x="590" y="62" fill="#94a3b8" font-family="monospace" font-size="11">KERNEL ENFORCEMENT</text>
+  <rect x="590" y="72" width="275" height="10" rx="4" fill="#1e293b" />
+  <rect x="590" y="72" width="258" height="10" rx="4" fill="url(#glowBar)" />
+
+  <text x="590" y="108" fill="#94a3b8" font-family="monospace" font-size="11">TPM 2.0 ATTESTATION</text>
+  <rect x="590" y="118" width="275" height="10" rx="4" fill="#1e293b" />
+  <rect x="590" y="118" width="275" height="10" rx="4" fill="url(#glowBar)" />
+
+  <text x="590" y="154" fill="#94a3b8" font-family="monospace" font-size="11">AIR-GAPPED ISOLATION</text>
+  <rect x="590" y="164" width="275" height="10" rx="4" fill="#1e293b" />
+  <rect x="590" y="164" width="245" height="10" rx="4" fill="url(#glowBar)" />
+</svg>
