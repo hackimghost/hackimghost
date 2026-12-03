@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#161b22" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#da3633" stop-opacity="0" />
+      <stop offset="50%" stop-color="#da3633" stop-opacity="1" />
+      <stop offset="100%" stop-color="#da3633" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="210" rx="10" fill="url(#bg)" stroke="#30363d" stroke-width="1.5" />
+  <rect x="180" y="38" width="840" height="2" fill="url(#accent)" />
+
+  <text x="600" y="108" text-anchor="middle" fill="#f0f6fc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="6">
+    PHT SECURITY SYSTEM
+  </text>
+
+  <text x="600" y="148" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="500" letter-spacing="2.5">
+    ACTIVE KERNEL DEFENSE  •  ADVERSARY EMULATION  •  SOVEREIGN INTELLIGENCE
+  </text>
+
+  <rect x="180" y="174" width="840" height="2" fill="url(#accent)" />
+</svg>
